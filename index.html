@@ -140,7 +140,10 @@ a{color:inherit}
 .panel-h .mini{font-size:10.5px;color:var(--ink-3);letter-spacing:.12em}
 
 /* 期号列表 */
-.edition-list{display:flex;flex-direction:column;gap:2px}
+.edition-list{display:flex;flex-direction:column;gap:2px;max-height:204px;overflow-y:auto;padding-right:3px;scrollbar-width:thin;scrollbar-color:rgba(42,38,32,.28) transparent}
+.edition-list::-webkit-scrollbar{width:5px}
+.edition-list::-webkit-scrollbar-thumb{background:rgba(42,38,32,.26);border-radius:3px}
+.edition-list::-webkit-scrollbar-track{background:transparent}
 .ed-btn{
   display:flex;align-items:center;gap:9px;width:100%;text-align:left;
   padding:7px 8px;border-radius:7px;font-size:13px;color:var(--ink-2);
@@ -527,6 +530,8 @@ a{color:inherit}
 
 /* 左栏控件 */
 [data-theme="tech"] .ed-btn{color:#93a6bf;border-radius:6px}
+[data-theme="tech"] .edition-list{scrollbar-color:rgba(120,170,255,.34) transparent}
+[data-theme="tech"] .edition-list::-webkit-scrollbar-thumb{background:rgba(120,170,255,.3)}
 [data-theme="tech"] .ed-btn:hover{background:rgba(90,168,255,.08)}
 [data-theme="tech"] .ed-btn i{border-color:#3d5470}
 [data-theme="tech"] .ed-btn.on{background:rgba(90,168,255,.14);color:#dbeaff}
