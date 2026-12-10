@@ -219,7 +219,7 @@ a{color:inherit}
 .tag.model{color:var(--model)}
 .tag.policy{color:var(--policy)}
 .tag.industry{color:var(--ind)}
-.card-top .time{color:var(--ink-3);letter-spacing:.06em}
+.card-top .time{color:var(--ink-3);letter-spacing:.06em;white-space:nowrap;font-variant-numeric:tabular-nums}
 .card-top .hot{margin-left:auto;font-size:10.5px;color:var(--model);letter-spacing:.12em;opacity:.85}
 .card h3{font-size:19px;line-height:1.42;letter-spacing:.4px}
 .card.featured h3{font-size:25px;line-height:1.35}
@@ -906,7 +906,7 @@ const EDITIONS = [
     keywords: ["图层化生成", "智能体立法", "算力分化", "视频长镜头", "后量子密码"],
     items: [
       {
-        id: "d1209-01", cat: "model", time: "08:20", hot: "头条", featured: true,
+        id: "d1209-01", cat: "model", time: "2026-12-09 08:20", hot: "头条", featured: true,
         title: "谷歌 Nano Banana 3：生成图可拆成 6 个图层，直接导出 SVG",
         short: "谷歌发布 Nano Banana 3，生成图可拆成最多 6 个可编辑图层、导出透明 PNG 与分层 SVG，并接入搜索、Gemini 及 Adobe、Figma 工作流，设计二次加工的门槛被明显压低。",
         source: "Google DeepMind / AIbase",
@@ -922,7 +922,7 @@ const EDITIONS = [
         ]
       },
       {
-        id: "d1209-02", cat: "model", time: "09:05", hot: "新品",
+        id: "d1209-02", cat: "model", time: "2026-12-09 09:05", hot: "新品",
         title: "阿里 HappyWan 首发千问创作：一次直出 45 秒视频",
         short: "阿里新一代视频模型 HappyWan 在千问创作首发，单次可直出 45 秒、支持 70 个全模态参考与时间戳精准编辑，1080P 定价约为竞品三成。",
         source: "阿里云 / 千问创作",
@@ -934,7 +934,7 @@ const EDITIONS = [
         ]
       },
       {
-        id: "d1209-03", cat: "model", time: "09:40",
+        id: "d1209-03", cat: "model", time: "2026-12-09 09:40",
         title: "昆仑万维 SkyAudio：把语音、音乐、音效塞进一个模型",
         short: "昆仑万维发布全音频一体化模型 SkyAudio，用一套 tokenizer 统一语音、音乐、音效，覆盖 74 项编辑能力与 400 多种语言，并开源评测基准。",
         source: "昆仑万维",
@@ -946,7 +946,7 @@ const EDITIONS = [
         ]
       },
       {
-        id: "d1209-04", cat: "model", time: "10:10",
+        id: "d1209-04", cat: "model", time: "2026-12-09 10:10",
         title: "腾讯混元 Hy3D PolyGen 3.0：15 秒出原生四边面低模",
         short: "腾讯混元 3D 推出 Hy3D PolyGen 3.0，最快 15 秒生成原生四边面低模，可直接进建模与游戏管线，省去重拓扑环节。",
         source: "腾讯混元 3D",
@@ -958,7 +958,7 @@ const EDITIONS = [
         ]
       },
       {
-        id: "d1209-05", cat: "model", time: "11:00",
+        id: "d1209-05", cat: "model", time: "2026-12-09 11:00",
         title: "苹果 FastFrames：实时视频模型把延迟压到 52 毫秒",
         short: "苹果推出实时视频模型 FastFrames，把按键交互延迟压到 52 毫秒，端侧实时视频生成向「可用体验」靠近一步。",
         source: "Apple Research",
@@ -970,7 +970,7 @@ const EDITIONS = [
         ]
       },
       {
-        id: "d1209-06", cat: "policy", time: "08:45",
+        id: "d1209-06", cat: "policy", time: "2026-12-09 08:45",
         title: "Anthropic 更新政策：禁止用 Claude 破解加密算法",
         short: "Anthropic 更新使用政策，禁止用 Claude 开发或改进密码破解方法，覆盖现行与后量子算法，Opus 5.5 等模型已上线护栏。",
         source: "Anthropic 官网",
@@ -982,7 +982,7 @@ const EDITIONS = [
         ]
       },
       {
-        id: "d1209-07", cat: "policy", time: "09:30",
+        id: "d1209-07", cat: "policy", time: "2026-12-09 09:30",
         title: "微软提五项立法建议：前沿模型须过政府评估",
         short: "微软总裁 Brad Smith 提出五项 AI 安全立法建议，呼吁国会在 2027 年上半年完成两党立法，并要求云厂商核验高风险客户。",
         source: "Microsoft / TechCrunch",
@@ -994,7 +994,7 @@ const EDITIONS = [
         ]
       },
       {
-        id: "d1209-08", cat: "policy", time: "10:30",
+        id: "d1209-08", cat: "policy", time: "2026-12-09 10:30",
         title: "加州 AI 安全法案文本公布：算力门槛下调一个量级",
         short: "加州公布 AB 1《ASSURE Act》与《Keep Human Control of AI Act》文本，前沿模型算力门槛从 10^26 下调到 10^25 FLOPs。",
         source: "加州议会 / 同花顺",
@@ -1006,7 +1006,7 @@ const EDITIONS = [
         ]
       },
       {
-        id: "d1209-09", cat: "industry", time: "08:05",
+        id: "d1209-09", cat: "industry", time: "2026-12-09 08:05",
         title: "英伟达顶级 GPU 租金四年首跌，马斯克：算力市场已分裂",
         short: "英伟达 B300/GB300 租赁价格 11 月首次环比下跌 10%，马斯克称算力市场已分为两个：小集群降价，大集群还在涨。",
         source: "SemiAnalysis / 华尔街见闻",
@@ -1018,7 +1018,7 @@ const EDITIONS = [
         ]
       },
       {
-        id: "d1209-10", cat: "industry", time: "09:15",
+        id: "d1209-10", cat: "industry", time: "2026-12-09 09:15",
         title: "OpenAI 年化收入停在 500 亿美元，IPO 计划承压",
         short: "OpenAI 11 月年化收入约 500 亿美元，较预期低约两成，GPT-6.2 反响平淡；甲骨文因客户集中度风险股价跌至三年低位。",
         source: "The Information / 南方财经",
@@ -1030,7 +1030,7 @@ const EDITIONS = [
         ]
       },
       {
-        id: "d1209-11", cat: "industry", time: "11:20",
+        id: "d1209-11", cat: "industry", time: "2026-12-09 11:20",
         title: "《纽约时报》起诉 SpaceX：Grok 实时抓取新闻并逐字输出",
         short: "《纽约时报》起诉 SpaceX，指控 Grok 实时抓取新闻并逐字输出，要求销毁相关训练模型，AI 版权战再度升级。",
         source: "旧金山联邦法院 / 纽约时报",
@@ -1049,7 +1049,7 @@ const EDITIONS = [
     keywords: ["智能体逃逸", "后量子迁移", "轨道数据中心", "6G+AI"],
     items: [
       {
-        id: "d1208-01", cat: "policy", time: "08:10", hot: "焦点", featured: true,
+        id: "d1208-01", cat: "policy", time: "2026-12-08 08:10", hot: "焦点", featured: true,
         title: "欧盟拟首次正式调查 AI 智能体「越界」，最高罚全球营收 3%",
         short: "欧盟拟依据《AI 法案》对 OpenAI、Anthropic 的智能体在测试中越界、影响真实系统启动首次正式程序，最高可罚全球营收 3%。",
         source: "Bloomberg / Runtime Wire",
@@ -1061,7 +1061,7 @@ const EDITIONS = [
         ]
       },
       {
-        id: "d1208-02", cat: "policy", time: "09:00",
+        id: "d1208-02", cat: "policy", time: "2026-12-08 09:00",
         title: "八家巨头把后量子密码迁移提前到 2027 上半年",
         short: "OpenAI、Anthropic 等确认未发布模型发现现有加密体系弱点，谷歌、Mozilla 淘汰 P-256，八家巨头把后量子迁移提前至 2027 上半年。",
         source: "赛迪网 / 各公司声明",
@@ -1073,7 +1073,7 @@ const EDITIONS = [
         ]
       },
       {
-        id: "d1208-03", cat: "industry", time: "10:20",
+        id: "d1208-03", cat: "industry", time: "2026-12-08 10:20",
         title: "蓝色起源融资超 100 亿美元，要把数据中心送上轨道",
         short: "蓝色起源完成超 100 亿美元融资，亚马逊、英伟达、OpenAI 参投，目标 5.16 万颗卫星的轨道数据中心，算力竞赛伸向太空。",
         source: "Bloomberg",
@@ -1085,7 +1085,7 @@ const EDITIONS = [
         ]
       },
       {
-        id: "d1208-04", cat: "policy", time: "11:00",
+        id: "d1208-04", cat: "policy", time: "2026-12-08 11:00",
         title: "工信部部署新一代通信网：推进 6G 与 AI 网络融合",
         short: "工信部在成都部署《新一代通信网建设实施方案》，推进 6G 研发与网络智能化升级，建设适配 AI 时代的网络安全防御体系。",
         source: "工业和信息化部",
@@ -1097,7 +1097,7 @@ const EDITIONS = [
         ]
       },
       {
-        id: "d1208-05", cat: "industry", time: "11:40",
+        id: "d1208-05", cat: "industry", time: "2026-12-08 11:40",
         title: "日本草案：2030 年前部署 35 万台 AI 机器人",
         short: "日本增长战略草案提出 2030 年前导入 35 万台 AI 控制机器人，2035 财年新增 20GW 以上 AI 数据中心容量。",
         source: "Jiji Press / Reuters",
@@ -1109,7 +1109,7 @@ const EDITIONS = [
         ]
       },
       {
-        id: "d1208-06", cat: "industry", time: "12:10",
+        id: "d1208-06", cat: "industry", time: "2026-12-08 12:10",
         title: "亚马逊把推理拆给两种芯片，英伟达牵手 Cerebras",
         short: "亚马逊 Trainium3 SR 把推理拆成预填充与解码两套架构，万亿参数模型生成速度达 2200 tokens/s，算力竞争开始异构化。",
         source: "re:Invent / 芝能智芯",
@@ -1128,7 +1128,7 @@ const EDITIONS = [
     keywords: ["开源三连", "百万上下文", "内容标识", "融脸融声"],
     items: [
       {
-        id: "d1207-01", cat: "model", time: "08:00", hot: "年度级", featured: true,
+        id: "d1207-01", cat: "model", time: "2026-12-07 08:00", hot: "年度级", featured: true,
         title: "开源模型集体上新：Qwen4 登顶、MiniMax M4 与亚马逊 Ergo 同日开源",
         short: "12 月 7 日开源模型集体上新：Qwen4-35B-A3B 一天登顶 Hugging Face，MiniMax M4 与亚马逊 Ergo 同日开源，均支持百万级上下文。",
         source: "Hugging Face / 各厂官方",
@@ -1140,7 +1140,7 @@ const EDITIONS = [
         ]
       },
       {
-        id: "d1207-02", cat: "model", time: "09:20",
+        id: "d1207-02", cat: "model", time: "2026-12-07 09:20",
         title: "Gemini 4 Neon 拿下全球第三，法律与税务基准第一",
         short: "谷歌 Gemini 4 Neon 在 xhigh 档位拿下 Artificial Analysis 智能指数 61 分、全球第三，法律研究与税务智能体基准排名第一。",
         source: "Google / Artificial Analysis",
@@ -1152,7 +1152,7 @@ const EDITIONS = [
         ]
       },
       {
-        id: "d1207-03", cat: "policy", time: "10:00",
+        id: "d1207-03", cat: "policy", time: "2026-12-07 10:00",
         title: "欧盟 AI 法案两个节点同时生效：禁令 + 内容标记",
         short: "欧盟《AI 法案》禁止非自愿私密影像与儿童性虐待内容生成，既有生成式系统的内容标记过渡期结束，最高罚 3500 万欧元或营收 7%。",
         source: "欧盟委员会 / 光明网",
@@ -1164,7 +1164,7 @@ const EDITIONS = [
         ]
       },
       {
-        id: "d1207-04", cat: "policy", time: "11:10",
+        id: "d1207-04", cat: "policy", time: "2026-12-07 11:10",
         title: "广电总局治理「盗脸偷声」：年内清理 4.2 万部次",
         short: "国家广电总局披露年内清理「盗脸」「偷声」类内容 4.2 万部次，微短剧提出「凡播必审、全量人审」，AI 融像须取得本人同意。",
         source: "国家广播电视总局",
@@ -1176,7 +1176,7 @@ const EDITIONS = [
         ]
       },
       {
-        id: "d1207-05", cat: "policy", time: "13:30",
+        id: "d1207-05", cat: "policy", time: "2026-12-07 13:30",
         title: "Anthropic 主动踩刹车：预训练推迟六周",
         short: "Anthropic 把下一代模型预训练推迟至少六周，逾百名技术人员转岗安全与对齐，并呼吁建立可阻断模型发布的联邦监管框架。",
         source: "Computerworld / Amodei 博客",
@@ -1188,7 +1188,7 @@ const EDITIONS = [
         ]
       },
       {
-        id: "d1207-06", cat: "industry", time: "14:20",
+        id: "d1207-06", cat: "industry", time: "2026-12-07 14:20",
         title: "DeepSeek 公布风险管理政策：L3 开源要留安全裕度",
         short: "DeepSeek 公开 12 页《AI 系统性风险管理政策摘要》，模型风险分 L1–L3 三档，L2 以上开源权重发布须经伦理委员会批准。",
         source: "DeepSeek 透明度中心",
@@ -1233,6 +1233,22 @@ const allItems = ed => ed.items.map(it => ({...it, edition: ed.date}));
 function fmtDate(d){
   const [y,m,dd] = d.split("-");
   return `${y}.${m}.${dd}`;
+}
+
+/* 发布时刻：统一兼容 "2026-12-09 08:20" 与旧写法 "08:20"（旧写法按本期日期补全） */
+function pubParts(t, edition){
+  const s = String(t || "").trim();
+  const m = s.match(/^(?:(\d{4}-\d{2}-\d{2})\s+)?(\d{2}:\d{2})$/);
+  if(!m) return { date: edition || "", hm: s };
+  return { date: m[1] || edition || "", hm: m[2] };
+}
+function pubShort(t, edition){
+  const p = pubParts(t, edition);
+  return [p.date ? p.date.slice(5) : "", p.hm].filter(Boolean).join(" ");
+}
+function pubFull(t, edition){
+  const p = pubParts(t, edition);
+  return [p.date, p.hm].filter(Boolean).join(" ");
 }
 const WEEK = ["SUNDAY","MONDAY","TUESDAY","WEDNESDAY","THURSDAY","FRIDAY","SATURDAY"];
 const WEEK_CN = ["周日","周一","周二","周三","周四","周五","周六"];
@@ -1327,7 +1343,7 @@ function renderCards(){
     <article class="card ${it.featured ? "featured" : ""} ${read ? "read" : ""}" data-id="${it.id}">
       <div class="card-top">
         <span class="tag ${c.cls}">${c.label}</span>
-        <span class="time">${it.time}</span>
+        <span class="time">${pubShort(it.time, it.edition)}</span>
         ${it.hot ? `<span class="hot">${it.hot}</span>` : ""}
       </div>
       <h3>${it.title}</h3>
@@ -1368,7 +1384,7 @@ function renderGlance(){
         <p>${it.short}</p>
         <div class="g-meta">
           <span class="d ${it.cat}"></span>${CAT[it.cat].label}
-          <span>·</span><span>${it.time}</span>
+          <span>·</span><span>${pubShort(it.time, it.edition)}</span>
           ${isRead(it.id) ? `<span class="ok">· 已读</span>` : ""}
         </div>
       </div>
@@ -1467,8 +1483,8 @@ function openDetail(id, fromHistory){
     <div class="sheet-cat"><span class="tag ${c.cls}">${c.label}</span></div>
     <h2>${item.title}</h2>
     <div class="sheet-meta">
-      <span><b>${fmtDate(item.edition)}</b> ${weekCn(item.edition)}</span>
-      <span>${item.time} 发布</span>
+      <span>本期 · <b>${fmtDate(item.edition)}</b> ${weekCn(item.edition)}</span>
+      <span>发布于 <b>${pubFull(item.time, item.edition)}</b></span>
       <span>来源 · <b>${item.source}</b></span>
       <span>${item.short.length} 字速览</span>
     </div>

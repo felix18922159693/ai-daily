@@ -12,7 +12,7 @@
  *   "date": "2026-12-12",
  *   "keywords": ["关键词1", "关键词2", "关键词3", "关键词4", "关键词5"],
  *   "items": [
- *     { "cat": "model", "time": "08:20", "hot": "头条", "featured": true,
+ *     { "cat": "model", "time": "2026-12-12 08:20", "hot": "头条", "featured": true,
  *       "title": "...", "short": "≤100字", "source": "...",
  *       "tags": ["a","b","c"], "points": ["...","..."], "body": ["...","..."] }
  *   ]
@@ -109,7 +109,7 @@ if (!Array.isArray(items)) {
     const tag = `items[${i}]`;
     if (!CATS.has(it.cat)) fail(`${tag}.cat 非法: ${it.cat}`);
     else catCount[it.cat]++;
-    if (!/^\d{2}:\d{2}$/.test(it.time || "")) fail(`${tag}.time 应为 HH:MM，收到 ${it.time}`);
+    if (!/^(?:\d{4}-\d{2}-\d{2}\s+)?\d{2}:\d{2}$/.test(it.time || "")) fail(`${tag}.time 应为 "YYYY-MM-DD HH:MM" 或 "HH:MM"，收到 ${it.time}`);
     if (!it.title || it.title.length < 8) fail(`${tag}.title 过短或缺失`);
     if (it.title && it.title.length > 46) warns.push(`${tag}.title 偏长（${it.title.length} 字），卡片可能截断`);
     if (typeof it.short !== "string" || !it.short) fail(`${tag}.short 缺失`);
@@ -144,6 +144,11 @@ const idp = `d${mm}${dd}`;
 const issue = Math.max(...editions.map(x => x.issue || 0)) + 1;
 
 const q = v => JSON.stringify(v);
+// 发布时刻统一存成 "YYYY-MM-DD HH:MM"；草稿只写 "HH:MM" 时按本期日期补全
+const normTime = t => {
+  const s = String(t).trim();
+  return /^\d{2}:\d{2}$/.test(s) ? `${draft.date} ${s}` : s;
+};
 const edition = {
   date: draft.date,
   issue,
@@ -151,7 +156,7 @@ const edition = {
   items: items.map((it, i) => ({
     id: `${idp}-${String(i + 1).padStart(2, "0")}`,
     cat: it.cat,
-    time: it.time,
+    time: normTime(it.time),
     hot: it.hot || "",
     featured: !!it.featured,
     title: it.title,
